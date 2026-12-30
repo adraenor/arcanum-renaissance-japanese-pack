@@ -1265,3 +1265,63 @@ unexpected text after number	数値の後に余分な文字があります
 unknown	不明
 unknown attribute	不明な能力値
 “!” means the merchant is short on gold.	「！」は商人の所持金が足りない印です。
+%u MB	%u MB
+%u.%u GB	%u.%u GB
+Not enough disk space.	ディスクの空き容量が不足しています。
+No connection. The downloaded part is kept.	接続できません。ダウンロード済みのデータは保持されます。
+High demand, try again later	混み合っています。しばらくしてからお試しください
+The downloaded part is kept.	ダウンロード済みのデータは保持されます。
+The downloaded file is damaged.	ダウンロードしたファイルが破損しています。
+HD files cannot be installed safely on this type of drive.	この形式のドライブにはHDファイルを安全に導入できません。
+%s more space is needed.	空き容量があと%s必要です。
+Free space could not be checked. Trying again…	空き容量を確認できませんでした。再試行中…
+movies	ムービー
+portraits	肖像画
+story slides	物語のスライド
+In HD: %s.	HD化する項目：%s
+Nothing can be downloaded: the system did not start ArcanumModern/hd/hd-media-helper. Allow it to run, then start the game again.	ArcanumModern/hd/hd-media-helper を起動できないため、ダウンロードできません。実行を許可してからゲームを再起動してください。
+Created on this computer, 5 to 10 min	このPCで作成（5～10分）
+You can change this later in Options > Graphics.	後から「設定」→「グラフィック」で変更できます。
+Total %s  ·  Free %s	合計 %s  ·  空き %s
+The places you walk through keep their original graphics.	移動中の風景は元のグラフィックのままです。
+Refusing or changing the size deletes %s already received.	辞退するかサイズを変更すると、ダウンロード済みの%sが削除されます。
+Refusing deletes %s already received.	辞退すると、ダウンロード済みの%sが削除されます。
+Download. %s suits this screen	この画面の推奨サイズ：%s
+Download. Best for this screen: %s	この画面の推奨サイズ：%s
+Movies	ムービー
+The movies need %s more space. The pictures will be installed now.	ムービーにはあと%s必要です。先に画像を導入します。
+D-pad: choose, change size  ·  %s: select  ·  %s: play	十字キー：選択・サイズ変更  ·  %s：決定  ·  %s：プレイ
+Ready	準備完了
+Local maps	地域地図
+Downloading	ダウンロード中
+Movies %s	ムービー %s
+%s of %s	%s / %s
+about %d min left	残り約%d分
+You can play now: the download continues in the background.	今すぐプレイできます。ダウンロードはバックグラウンドで続きます。
+If you stop, the maps already made are kept.	中止しても作成済みの地図は保持されます。
+Try again	再試行
+Prepare %s	%sを準備
+Suits this screen	この画面におすすめ
+Not installed	未導入
+Downloading in the background	バックグラウンドでダウンロード中
+Cancel %d%%	中止 %d%%
+No connection	接続できません
+Download %s	ダウンロード %s
+Delete %s?	%sを削除しますか？
+Delete %s	%sを削除
+Pictures	画像
+The files could not be deleted.	ファイルを削除できませんでした。
+Deleting…	削除中…
+Checking…	確認中…
+Nothing is available for download yet.	現在ダウンロードできるファイルはありません。
+Free %s	空き %s
+Improve graphics?	グラフィックを向上させますか？
+Without movies	ムービーなし
+If you continue without installing, you will not be asked again. You can download later in Options > Graphics.	導入せずに続行すると、次回から確認しません。後から「設定」→「グラフィック」でダウンロードできます。
+You can play. To continue the download, open Options > Graphics.	プレイできます。ダウンロードを再開するには「設定」→「グラフィック」を開いてください。
+Preparing improved graphics	高画質化の準備中
+Improved graphics files	高画質化ファイル
+Improved graphics	高画質化
+Manage files…	ファイルを管理…
+Older releases	過去のバージョン
+Visit project	プロジェクトを見る
