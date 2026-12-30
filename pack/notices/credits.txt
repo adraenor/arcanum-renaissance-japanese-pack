@@ -1,0 +1,27 @@
+Arcanum Renaissance 日本語パック / Japanese language pack
+
+原作の日本語訳：higesho
+日本語化パッチのサイト：https://higesho.github.io/arcanum-ja/
+日本語化パッチのリポジトリ：https://github.com/higesho/arcanum-ja
+利用許可と条件：https://github.com/higesho/arcanum-ja/issues/3#issuecomment-8216650727
+
+higesho さんの許可を得て、日本語化パッチ v1.5 の訳文を UTF-8 に変換し、Arcanum Renaissance 用に一部の訳文を変更しました。UAP 2.0.2 と修正パッチに合わせて地名、会話、評判などを調整し、Renaissance 独自の画面、チュートリアル、住宅、アイテム説明、ムービーとエンディングの字幕を翻訳しました。
+
+パックの制作・管理は adraenor（Arcanum Renaissance）が担当します。本パックは無料です。ゲーム本体、音声、元の dinput.dll は含みません。
+
+日本語パックの誤訳や不具合は Arcanum Renaissance までご報告ください。
+https://github.com/adraenor/arcanum-modern/issues
+
+元の日本語化パッチのリポジトリには報告しないでください。
+
+Original Japanese translation by higesho. With permission, Arcanum Renaissance
+converted the v1.5 translation to UTF-8 and changed parts of the wording for
+the patched English campaign. Renaissance contributors supplied the additional
+interface, tutorial, housing, item descriptions and subtitles. This adaptation
+is maintained by adraenor and distributed free of charge for Arcanum Renaissance.
+Report translation or installation issues to Arcanum Renaissance at the link above.
+The permission for this adaptation is not a blanket license for other projects.
+
+Additional item descriptions based on SCARaw's work. See notices/aid-mit.txt.
+Arcanum and the original game remain the property of their respective owners.
+The Japanese glyphs are part of Renaissance, licensed separately under SIL OFL 1.1.

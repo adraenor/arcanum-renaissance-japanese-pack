@@ -1,0 +1,12 @@
+name: Japanese language pack
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - run: python3 verify.py
+      - run: python3 build.py
+      - run: cd dist && sha256sum --strict -c SHA256SUMS.txt

@@ -1,0 +1,2 @@
+* text=auto eol=lf
+pack/** -text whitespace=-trailing-space,-space-before-tab
