@@ -4,7 +4,7 @@
   "name": "日本語",
   "author": "higesho (Japanese translation) and Arcanum Renaissance contributors (adaptation)",
   "license": "Free distribution for Arcanum Renaissance with permission from higesho. See notices/credits.txt.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minimum": "2.8.1",
   "maximum": "2.99.99",
   "editions": [
