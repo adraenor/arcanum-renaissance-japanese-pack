@@ -4,7 +4,7 @@
 
 ## 導入方法
 
-日本語表示に対応する次回の Arcanum Renaissance が必要です。2.8.0 以前のバージョンでは使用できません。
+Arcanum Renaissance 2.8.1 以降が必要です。
 
 1. 英語版のゲームに [Arcanum Renaissance](https://arcanum-renaissance.org/) を導入します。
 2. ランチャーで Unofficial Arcanum Patch 2.0.2 と Hotfixes 1.2.0 を導入します。
