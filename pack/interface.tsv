@@ -1422,3 +1422,6 @@ Dialogue background	会話の背景
 Wood	木目
 Transparent	透明
 Show dialogue text without panels obscuring characters.	キャラクターを隠す背景パネルを消し、会話の文字だけを表示します。
+Points spent %d/5 · Rank %d/20 · Modifier %+d	使用ポイント %d/5 · ランク %d/20 · 補正 %+d
+Next point · Requires %s %d · Gain %+d	次のポイント · 必要条件 %s %d · 上昇量 %+d
+No immediate gain. Repeat the action to spend the point.	今はランクが上がりません。ポイントを使うには、もう一度同じ操作をしてください。
