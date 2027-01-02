@@ -1434,3 +1434,5 @@ Converting saved games	セーブデータを変換中
 Load a copy marked UAP. Your original saves are unchanged.	UAP と表示されたコピーを読み込んでください。元のセーブデータは変更されていません。
 Some saves need review or could not be converted. Check report.json in save-backups.	一部のデータは確認が必要か、変換できませんでした。save-backups 内の report.json をご確認ください。
 Installation or conversion failed. Keep your original saves and try again.	導入または変換に失敗しました。元のセーブデータを保管してから再試行してください。
+Fix dialogues, items and areas. Your UAP stays. Saves are copied and checked first. HD maps must be prepared again. Some fixes may not reach a game in progress.	会話、アイテム、エリアを修正します。導入済みのUAPは残ります。セーブは先にコピーして検証します。HDマップは作り直しが必要です。進行中のゲームには効かない修正もあります。
+Unofficial patch with the Race Mod. Changes quests, scripts, statistics, items and races; a campaign in progress may hit blocked quests or incompatibilities. Saves are copied and checked first, original files stay. HD maps must be prepared again.	Race Mod入りの非公式パッチ。クエスト、スクリプト、能力値、アイテム、種族を変更します。進行中のゲームではクエストが止まるなどの不具合が出ることがあります。セーブは先にコピーして検証し、元のファイルは残ります。HDマップは作り直しが必要です。
