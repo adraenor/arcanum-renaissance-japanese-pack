@@ -1436,3 +1436,16 @@ Some saves need review or could not be converted. Check report.json in save-back
 Installation or conversion failed. Keep your original saves and try again.	導入または変換に失敗しました。元のセーブデータを保管してから再試行してください。
 Fix dialogues, items and areas. Your UAP stays. Saves are copied and checked first. HD maps must be prepared again. Some fixes may not reach a game in progress.	会話、アイテム、エリアを修正します。導入済みのUAPは残ります。セーブは先にコピーして検証します。HDマップは作り直しが必要です。進行中のゲームには効かない修正もあります。
 Unofficial patch with the Race Mod. Changes quests, scripts, statistics, items and races; a campaign in progress may hit blocked quests or incompatibilities. Saves are copied and checked first, original files stay. HD maps must be prepared again.	Race Mod入りの非公式パッチ。クエスト、スクリプト、能力値、アイテム、種族を変更します。進行中のゲームではクエストが止まるなどの不具合が出ることがあります。セーブは先にコピーして検証し、元のファイルは残ります。HDマップは作り直しが必要です。
+Tools	ツール
+Editor guide	エディターガイド
+Download both	両方をダウンロード
+Launch WorldEd	WorldEd を起動
+Launch ScrEditor	ScrEditor を起動
+Create maps and edit the game world.	マップを作成し、ゲームの世界を編集します。
+Write scripts and dialogues.	スクリプトや会話を作成します。
+Both editors install together.	両方のエディターをまとめてインストールします。
+Download available on Windows only.	ダウンロードは Windows でのみ利用できます。
+Downloading…	ダウンロード中…
+Download or verification failed. Try again.	ダウンロードまたは検証に失敗しました。再試行してください。
+Could not open this file.	ファイルを開けませんでした。
+The new editors are not available in this release yet.	このバージョンではまだ新しいエディターを利用できません。
