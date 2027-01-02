@@ -1425,3 +1425,12 @@ Show dialogue text without panels obscuring characters.	キャラクターを隠
 Points spent %d/5 · Rank %d/20 · Modifier %+d	使用ポイント %d/5 · ランク %d/20 · 補正 %+d
 Next point · Requires %s %d · Gain %+d	次のポイント · 必要条件 %s %d · 上昇量 %+d
 No immediate gain. Repeat the action to spend the point.	今はランクが上がりません。ポイントを使うには、もう一度同じ操作をしてください。
+Install and convert	導入して変換
+Without UAP	UAP なし
+We strongly recommend installing UAP and converting your saves.	UAP を導入してセーブデータを変換することを強くおすすめします。
+Future releases will require UAP with Race Mod and Hotfixes. Playing without them is discouraged.	今後のバージョンでは Race Mod と Hotfixes を含む UAP が必須になります。未導入でのプレイは推奨しません。
+Saves found. Conversion is experimental. You may encounter blocked quests or a different ending. Originals are kept. A new campaign is safest. Allow 2 GB plus room for copies. Rebuild HD maps afterwards.	セーブデータが見つかりました。変換は試験的な機能です。クエストが進まなくなったり、結末が変わったりする可能性があります。元のデータは残ります。新しいキャンペーンを始める方が安全です。2 GB とコピー用の空き容量が必要です。導入後に HD マップを再作成してください。
+Converting saved games	セーブデータを変換中
+Load a copy marked UAP. Your original saves are unchanged.	UAP と表示されたコピーを読み込んでください。元のセーブデータは変更されていません。
+Some saves need review or could not be converted. Check report.json in save-backups.	一部のデータは確認が必要か、変換できませんでした。save-backups 内の report.json をご確認ください。
+Installation or conversion failed. Keep your original saves and try again.	導入または変換に失敗しました。元のセーブデータを保管してから再試行してください。
